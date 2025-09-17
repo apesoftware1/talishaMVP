@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="Project placeholder 3">
+  <rect width="400" height="250" fill="#E5E7EB"/>
+  <rect x="40" y="90" width="100" height="80" fill="#D1D5DB"/>
+  <rect x="160" y="70" width="200" height="120" fill="#D1D5DB"/>
+  <path d="M40 90 L90 60 L140 90" fill="#D1D5DB"/>
+  <path d="M160 70 L260 30 L360 70" fill="#D1D5DB"/>
+</svg>
+

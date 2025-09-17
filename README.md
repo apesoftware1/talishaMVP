@@ -1,40 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+GDC Capital — Marketing Website (Next.js + Tailwind, JSX)
 
-## Getting Started
+Getting started
 
-First, run the development server:
+1. Install dependencies:
+   npm install
+2. Run the dev server:
+   npm run dev
+3. Build for production:
+   npm run build
+4. Start production server:
+   npm start
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Tech stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Next.js (pages router, JSX only)
+- Tailwind CSS v4
+- ESLint (Next.js config)
+- Jest + React Testing Library (example test)
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+Structure
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+- src/pages: 8 pages (Home, About, Services, Projects, Testimonials, Careers, Contact, Pricing)
+- src/components: shared UI (Header, Footer, Hero, ServiceCard, ProjectCard, Modal, ContactForm, LogoGrid, SchemaData)
+- src/hooks: useWindowSize, useFormValidation
+- src/utils/constants.js: colors, nav, copy
+- public/images: placeholder assets
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+Accessibility checklist
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Semantic headings and landmarks (header, main, footer)
+- Sufficient color contrast (Steel/Charcoal #212121 text on Concrete Light #F5F5F5)
+- Focusable interactive elements with visible focus states
+- aria-labels on icons and modal semantics
 
-## Learn More
+SEO
 
-To learn more about Next.js, take a look at the following resources:
+- Per-page <title> and <meta description>
+- JSON-LD via src/components/SchemaData.jsx
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+Replace placeholders
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Swap images in public/images (hero.svg, project-*.svg, logo.svg)
+- Update contact details in src/utils/constants.js
 
-## Deploy on Vercel
+Testing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+- Run tests: npm test
